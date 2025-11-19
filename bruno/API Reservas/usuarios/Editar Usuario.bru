@@ -1,0 +1,35 @@
+meta {
+  name: Editar Usuario
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:3000/api/usuarios/15
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "nombre": "Nombre Editado",
+    "celular": "3454000111"
+  }
+}
+
+body:multipart-form {
+  nombre: Adminmodif
+  apellido: NuevoTest
+  nombre_usuario: adminnuevo@correo.com
+  celular: 123455667
+  foto: @file(C:\Users\Silvia\Desktop\trabajo-integrador-prog-3\public\img\cliente.png)
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

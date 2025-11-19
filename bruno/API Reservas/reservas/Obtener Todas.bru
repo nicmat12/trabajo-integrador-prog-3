@@ -1,0 +1,20 @@
+meta {
+  name: Obtener Todas
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:3000/api/reservas
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

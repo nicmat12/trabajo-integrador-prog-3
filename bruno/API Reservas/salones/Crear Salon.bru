@@ -1,0 +1,35 @@
+meta {
+  name: Crear Salon
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:3000/api/salones
+  body: json
+  auth: bearer
+}
+
+headers {
+  : 
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "titulo": "Nuevo Salon",
+    "direccion": "Bolivia 345",
+    "latitud": null,
+    "longitud": null,
+    "capacidad": 98,
+    "importe": "100000.00"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

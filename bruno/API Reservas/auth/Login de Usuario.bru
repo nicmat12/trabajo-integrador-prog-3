@@ -1,0 +1,33 @@
+meta {
+  name: Login de Usuario
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:3000/api/auth/login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "nombre_usuario": "nicoadmin@correo.com",
+    "contrasenia": "pass123"
+  }
+}
+
+tests {
+  const response = res.getBody();
+  
+  const token = response.datos.token;
+  
+  bru.setEnvVar('token', token);
+  
+  console.log("¡Token guardado exitosamente!");
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

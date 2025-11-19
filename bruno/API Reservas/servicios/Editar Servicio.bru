@@ -1,0 +1,27 @@
+meta {
+  name: Editar Servicio
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:3000/api/servicios/9
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "descripcion": "Test Editado",
+    "importe": "80000.00"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

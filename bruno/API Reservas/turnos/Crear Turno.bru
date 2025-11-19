@@ -1,0 +1,28 @@
+meta {
+  name: Crear Turno
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:3000/api/turnos
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "orden": 4,
+    "hora_desde": "21:00:00",
+    "hora_hasta": "23:00:00"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

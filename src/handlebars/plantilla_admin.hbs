@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Notificación de Nueva Reserva</title></head>
+<body style="font-family: Arial, sans-serif; margin: 20px;">
+    <div style="max-width: 600px; margin: auto; padding: 20px; border: 1px solid #ddd; border-radius: 5px;">
+        <h2 style="color: #D32F2F;">Nueva Reserva</h2>
+        <p>Se ha registrado una nueva reserva en el sistema:</p>
+        <ul>
+            <li><strong>ID de Reserva:</strong> #{{id_reserva}}</li>
+            <li><strong>Cliente:</strong> {{nombre_cliente}} ({{cliente_email}})</li>
+            <li><strong>Salón:</strong> {{salon}}</li>
+            <li><strong>Fecha:</strong> {{fecha}}</li>
+            <li><strong>Turno:</strong> {{turno}}</li>
+            <li><strong>Importe Total:</strong> ${{importe_total}}</li>
+        </ul>
+        <p>Por favor, revisa el panel de administración para más detalles.</p>
+    </div>
+</body>
+</html>

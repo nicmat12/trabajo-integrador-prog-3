@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Reservas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Dashboard de Administrador</h1>
+    </header>
+    
+    <main class="container">
+        <div class="stats-grid">
+            
+            <div class="card">
+                <h2>Total de Salones Activos</h2>
+                <p id="total-salones">...</p>
+            </div>
+            
+            <div class="card">
+                <h2>Total de Reservas Activas</h2>
+                <p id="total-reservas">...</p>
+            </div>
+            
+            <div class="card">
+                <h2>Salón Más Reservado</h2>
+                <p id="salon-top">...</p>
+            </div>
+
+        </div>
+
+        <div id="error-box" class="error-box hidden">
+            <strong>Error:</strong> <span id="error-mensaje"></span>
+        </div>
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

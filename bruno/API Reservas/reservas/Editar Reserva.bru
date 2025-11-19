@@ -1,0 +1,30 @@
+meta {
+  name: Editar Reserva
+  type: http
+  seq: 5
+}
+
+put {
+  url: http://localhost:3000/api/reservas/11
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:multipart-form {
+  fecha_reserva: 2025-11-25
+  salon_id: 2
+  usuario_id: 16
+  turno_id: 2
+  tematica: Jugadores de Fútbol
+  servicios_ids: 1,2,3
+  foto_cumpleaniero: @file(C:\Users\Silvia\Desktop\trabajo-integrador-prog-3\public\img\cumpleaniero 2.png)
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,20 @@
+meta {
+  name: Obtener PDF
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:3000/api/reportes/reservas/pdf
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

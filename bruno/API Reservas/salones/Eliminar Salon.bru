@@ -1,0 +1,20 @@
+meta {
+  name: Eliminar Salon
+  type: http
+  seq: 5
+}
+
+delete {
+  url: http://localhost:3000/api/salones/15
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

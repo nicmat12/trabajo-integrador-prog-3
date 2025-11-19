@@ -1,0 +1,28 @@
+meta {
+  name: Editar Turno
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:3000/api/turnos/5
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "orden": 4,
+    "hora_desde": "21:00:00",
+    "hora_hasta": "23:20:00"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

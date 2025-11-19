@@ -1,0 +1,20 @@
+meta {
+  name: Eliminar Turno
+  type: http
+  seq: 5
+}
+
+delete {
+  url: http://localhost:3000/api/turnos/5
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,41 @@
+{
+  "name": "tip3",
+  "version": "1.0.0",
+  "description": "Trabajo integrador de casa de cumpleaños",
+  "homepage": "https://gitlab.com/Nicmat12/trabajo-integrador-prog-3#readme",
+  "bugs": {
+    "url": "https://gitlab.com/Nicmat12/trabajo-integrador-prog-3/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.com/Nicmat12/trabajo-integrador-prog-3.git"
+  },
+  "license": "ISC",
+  "author": "Nicolás Curbelo, Valentín Curbelo, Jonathan Farias, Abril Messina, Emilio Raffo",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node --watch src/reservas.js",
+    "dev": "node --watch src/reservas.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-validator": "^7.3.0",
+    "handlebars": "^4.7.8",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "mysql2": "^3.15.3",
+    "nodemailer": "^7.0.10",
+    "passport": "^0.7.0",
+    "passport-jwt": "^4.0.1",
+    "passport-local": "^1.0.0",
+    "puppeteer": "^24.29.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  }
+}

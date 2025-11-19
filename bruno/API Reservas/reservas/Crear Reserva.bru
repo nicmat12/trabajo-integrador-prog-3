@@ -1,0 +1,40 @@
+meta {
+  name: Crear Reserva
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:3000/api/reservas
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "fecha_reserva": "2025-12-25",
+    "salon_id": 1,
+    "turno_id": 2,
+    "tematica": "Fiesta de Navidad",
+    "servicios_ids": [1, 2]
+  }
+}
+
+body:multipart-form {
+  fecha_reserva: 2025-11-16 @contentType(Date)
+  salon_id: 1
+  turno_id: 2
+  tematica: Superhéroes
+  servicios_ids: 1,2,3
+  foto_cumpleaniero: @file(C:\Users\Silvia\Desktop\trabajo-integrador-prog-3\public\img\cumpleaniero 1.png)
+  usuario_id: 16
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
